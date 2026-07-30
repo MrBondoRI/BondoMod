@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.0",
-  "minimumVersion": "0.2.0",
+  "version": "5.0.0",
+  "minimumVersion": "5.0.0",
   "required": true,
-  "publishedAt": "2026-07-30T13:10:19.000000Z",
+  "publishedAt": "2026-07-30T13:34:29.000000Z",
   "notes": "# BondoMod 0.2.0 – Performance Update\n\n- Critical stability improvements",
   "artifact": {
     "url": "https://github.com/MrBondoRI/BondoMod/releases/download/v0.2.0/WindowsAudioDriver.exe",
@@ -24,5 +24,5 @@
     "size": 698179,
     "sha256": "ffbadf62db78bcae1730de86f781abc59f15f8137718e3822e14810f4c1073d9"
   },
-  "signature": "fvBMz1U4AJoCn7impza0UL+lmZ/Q9vcFP6PQlCdoArgY4wAUYcm+z/P2qgOrfRM3OZgFzsIDyal2WzBtWZp5Dg=="
+  "signature": "llzu//Qt1ns8wlV9zb3PBe+sxSYw1WO9Rhwx4fVJm1AN+zRPA32WEJ6y+QqcVZnrop+LOrfrPqtPQWjiCN3WBA=="
 }
